@@ -1,6 +1,6 @@
 # Rayane Hadji
 
-I am an electronics engineer focused on embedded systems, robotics, and automation.
+I’m an electronics engineer working with embedded systems, robotics, and automation.
 
 📍 Based in Boumerdes, Algeria
 
