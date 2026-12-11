@@ -2,8 +2,8 @@
 
 Electronics engineer focused on embedded systems, robotics, automation, and AI.
 
-Based in Boumerdes, Algeria  
-My portfolio: [rayane-hadji.github.io](https://rayane-hadji.github.io/)
+📍Based in Boumerdes, Algeria  
+🌐My portfolio: [rayane-hadji.github.io](https://rayane-hadji.github.io/)
 
 ## Education
 
