@@ -2,7 +2,8 @@
 
 I’m an electronics engineer working with embedded systems, robotics, automation, and AI.
 
-📍 Based in Boumerdes, Algeria
+📍 Based in Boumerdes, Algeria  
+🌐 My portfolio: [rayane-hadji.github.io](https://rayane-hadji.github.io/)
 
 ## Education
 - **Master's degree in Electronics of Embedded Systems**
